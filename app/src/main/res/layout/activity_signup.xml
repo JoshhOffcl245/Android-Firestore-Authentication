@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:padding="30dp">
+
+    <TextView
+        android:id="@+id/signupTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SIGN UP"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:fontFamily="@font/poppins_bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp" />
+
+    <EditText
+        android:id="@+id/signupUsernameInput"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="username"
+        android:textColorHint="#808080"
+        android:textColor="#000000"
+        android:fontFamily="@font/poppins"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="@drawable/input_background"
+        android:drawableStart="@drawable/ic_person"
+        android:drawablePadding="15dp"
+        android:layout_below="@+id/signupTitle"
+        android:layout_marginTop="60dp" />
+
+    <EditText
+        android:id="@+id/signupPasswordInput"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="password"
+        android:textColorHint="#808080"
+        android:textColor="#000000"
+        android:fontFamily="@font/poppins"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:inputType="textPassword"
+        android:background="@drawable/input_background"
+        android:drawableStart="@drawable/ic_lock"
+        android:drawablePadding="15dp"
+        android:layout_below="@+id/signupUsernameInput"
+        android:layout_marginTop="20dp" />
+
+    <EditText
+        android:id="@+id/confirmPasswordInput"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="confirm password"
+        android:textColorHint="#808080"
+        android:textColor="#000000"
+        android:fontFamily="@font/poppins"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:inputType="textPassword"
+        android:background="@drawable/input_background"
+        android:drawableStart="@drawable/ic_lock"
+        android:drawablePadding="15dp"
+        android:layout_below="@+id/signupPasswordInput"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/signupSubmitButton"
+        android:layout_width="250dp"
+        android:layout_height="55dp"
+        android:text="SIGN UP"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:fontFamily="@font/inter_semibold"
+        android:background="@drawable/button_primary"
+        android:layout_below="@+id/confirmPasswordInput"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? "
+            android:textColor="#B0B0B0"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins" />
+
+        <TextView
+            android:id="@+id/loginLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_bold"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+</RelativeLayout>

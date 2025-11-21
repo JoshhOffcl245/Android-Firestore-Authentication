@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">H2</string>
+    <string name="welcome">WELCOME</string>
+    <string name="login">LOG IN</string>
+    <string name="signup">SIGN UP</string>
+    <string name="username_hint">username</string>
+    <string name="password_hint">password</string>
+    <string name="confirm_password_hint">confirm password</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="sign_up_now">Sign up now</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="login_text">Login</string>
+    <string name="continue_with">Continue with</string>
+    <string name="logout">LOGOUT</string>
+    <string name="welcome_message">You have successfully logged in</string>
+    <string name="forgot_password_title">FORGOT PASSWORD</string>
+    <string name="enter_email_hint">Enter your email</string>
+    <string name="reset_password">RESET PASSWORD</string>
+    <string name="back_to_login">BACK TO LOGIN</string>
+    <string name="email_hint">email</string>
+    <string name="empty_username_error">Please enter username</string>
+    <string name="empty_password_error">Please enter password</string>
+    <string name="empty_confirm_password_error">Please confirm password</string>
+    <string name="password_mismatch_error">Passwords do not match</string>
+    <string name="password_length_error">Password must be at least 6 characters</string>
+    <string name="invalid_credentials">Invalid credentials</string>
+    <string name="login_successful">Login successful!</string>
+    <string name="account_created">Account created successfully!</string>
+    <string name="empty_email_error">Please enter your email</string>
+    <string name="invalid_email_error">Please enter a valid email</string>
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "838530769416",
+    "project_id": "h2-ipt",
+    "storage_bucket": "h2-ipt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838530769416:android:214c5c445f8a915e9627bd",
+        "android_client_info": {
+          "package_name": "com.example.a3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4oGNF1ji8fecjR1UUu2SuR719g14pUig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838530769416:android:e9c0f3185aa27ffc9627bd",
+        "android_client_info": {
+          "package_name": "com.example.h2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4oGNF1ji8fecjR1UUu2SuR719g14pUig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
